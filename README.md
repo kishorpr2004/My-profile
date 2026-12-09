@@ -1,10 +1,10 @@
-Hi, I'm Kishor PR 👋
+Hi, I'm Kishor PR 
 
 Aspiring DevOps Engineer
 
 I'm a BCA graduate from Kerala, India, passionate about learning DevOps, Cloud Computing, and Automation.
 
-🚀 Skills I'm Learning
+Skills I'm Learning
 
 - Linux & Shell Scripting
 - Git & GitHub
@@ -14,7 +14,7 @@ I'm a BCA graduate from Kerala, India, passionate about learning DevOps, Cloud C
 - Kubernetes
 - Terraform
 
-🛠️ Projects
+ Projects
 
 - AWS S3 Static Website Hosting
 - Linux System Administration
@@ -22,11 +22,11 @@ I'm a BCA graduate from Kerala, India, passionate about learning DevOps, Cloud C
 - Docker Containerization
 - Terraform Infrastructure Automation
 
-🎯 Career Goal
+ Career Goal
 
 To become a skilled DevOps Engineer.
 
-📫 Connect With Me
+ Connect With Me
 
 - LinkedIn: Add your LinkedIn URL
 - GitHub: Add your GitHub URL
