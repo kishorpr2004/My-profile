@@ -28,5 +28,5 @@ To become a skilled DevOps Engineer.
 
  Connect With Me
 
-- LinkedIn: www.linkedin.com/in/kishor-pr-45aa3340a
+- LinkedIn: www.linkedin.com/in/kishor-pr
 - GitHub: https://github.com/kishorpr2004
